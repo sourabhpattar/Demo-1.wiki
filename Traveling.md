@@ -1,3 +1,14 @@
 # I love traveling 
 ## Traveling is a part of life where every human being on earth enjoys traveling.
 [Link 1](https://images.app.goo.gl/zrkRwUNeZ6RP8avS9)
+
+### Places which i want to travel.
+
+1. * Leh Ladak
+1. * Jaipur
+1. * Himachal 
+1. * Shimala
+1. * Kashmir
+
+
+![Picture of bikes](https://lh3.googleusercontent.com/proxy/QWgRVmYk82Fb0Zo7YtftbyNS67Z4cACXXsj9-mPltekjZj9EWdooHwi2qmR1zEue3MWY15rG9RIo3YnObS55Q3gWOnpn82z-MtNAUODm)
