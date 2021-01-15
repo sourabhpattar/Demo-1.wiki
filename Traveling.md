@@ -12,3 +12,5 @@
 
 
 ![Picture of bikes](https://lh3.googleusercontent.com/proxy/QWgRVmYk82Fb0Zo7YtftbyNS67Z4cACXXsj9-mPltekjZj9EWdooHwi2qmR1zEue3MWY15rG9RIo3YnObS55Q3gWOnpn82z-MtNAUODm)
+
+![Ladakh nature](https://github.com/sourabhpattar/Demo-1/blob/main/leh%20ladak.jpg)
